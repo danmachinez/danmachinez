@@ -8,4 +8,6 @@ Currently building my portfolio — first sites for a church, an accounting offi
 
 Always learning. Interested in security.
 
-[dmcdev@proton.me](mailto:dmcdev@proton.me)
+## Contacts
+
+[LinkedIn](https://www.linkedin.com/in/dmachinez/) · [Instagram](https://www.instagram.com/_danmach/) · [Email](mailto:dmcdev@proton.me)
