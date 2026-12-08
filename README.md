@@ -10,4 +10,4 @@ Always learning. Interested in security.
 
 ## Contacts
 
-[LinkedIn](https://www.linkedin.com/in/dmachinez/) · [Instagram](https://www.instagram.com/_danmach/) · [Email](mailto:dmcdev@proton.me)
+<a href="https://www.instagram.com/_danmach/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="mailto:dmcdev@proton.me">Email</a>
