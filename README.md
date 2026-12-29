@@ -2,9 +2,9 @@
 
 Rio de Janeiro
 
-I build websites with AI for service providers and small businesses.
+I build digital solutions with AI for service providers and small businesses.
 
-Currently building my portfolio — first sites for a church, an accounting office and a family business — and learning by shipping.
+Currently studying web, automation, and Roblox game development — testing ideas and learning by building.
 
 Always learning. Interested in security.
 
