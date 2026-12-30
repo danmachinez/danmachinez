@@ -11,7 +11,7 @@ Always learning. Interested in security.
 ## Languages
 
 <!-- LANGUAGES:START -->
-Currently working with **Luau** — latest active repo: `studio-lorena`.
+Currently working with **Luau** — latest active repo: `studio-lorena` 🔒 `private`.
 
 ![Most used languages](assets/languages.svg)
 <!-- LANGUAGES:END -->
