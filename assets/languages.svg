@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="230" viewBox="0 0 460 230" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" letter-spacing="0.2">
+<rect width="460" height="230" rx="8" fill="#0D1117" stroke="#30363D"/>
+<text x="18" y="34" font-size="15" font-weight="700" letter-spacing="0.6" fill="#E6EDF3">MOST USED LANGUAGES</text>
+<circle cx="24" cy="58" r="6" fill="#5B9BD5"/>
+<text x="38" y="62" font-size="13" fill="#E6EDF3">Luau</text>
+<rect x="158" y="51" width="109" height="10" rx="5" fill="#5B9BD5"/>
+<text x="442" y="62" font-size="12.5" fill="#9BA7B4" text-anchor="end" font-family="ui-monospace, Consolas, monospace">39.6%</text>
+<circle cx="24" cy="84" r="6" fill="#6A9BB8"/>
+<text x="38" y="88" font-size="13" fill="#E6EDF3">Python</text>
+<rect x="158" y="77" width="80" height="10" rx="5" fill="#6A9BB8"/>
+<text x="442" y="88" font-size="12.5" fill="#9BA7B4" text-anchor="end" font-family="ui-monospace, Consolas, monospace">29.2%</text>
+<circle cx="24" cy="110" r="6" fill="#8B7BB8"/>
+<text x="38" y="114" font-size="13" fill="#E6EDF3">CSS</text>
+<rect x="158" y="103" width="47" height="10" rx="5" fill="#8B7BB8"/>
+<text x="442" y="114" font-size="12.5" fill="#9BA7B4" text-anchor="end" font-family="ui-monospace, Consolas, monospace">17.0%</text>
+<circle cx="24" cy="136" r="6" fill="#C46A4E"/>
+<text x="38" y="140" font-size="13" fill="#E6EDF3">HTML</text>
+<rect x="158" y="129" width="23" height="10" rx="5" fill="#C46A4E"/>
+<text x="442" y="140" font-size="12.5" fill="#9BA7B4" text-anchor="end" font-family="ui-monospace, Consolas, monospace">8.5%</text>
+<circle cx="24" cy="162" r="6" fill="#C9B458"/>
+<text x="38" y="166" font-size="13" fill="#E6EDF3">JavaScript</text>
+<rect x="158" y="155" width="16" height="10" rx="5" fill="#C9B458"/>
+<text x="442" y="166" font-size="12.5" fill="#9BA7B4" text-anchor="end" font-family="ui-monospace, Consolas, monospace">5.7%</text>
+<text x="18" y="216" font-size="11" fill="#8B949E">Currently working with Luau · latest repo: studio-lorena</text></svg>

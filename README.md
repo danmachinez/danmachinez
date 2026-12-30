@@ -8,6 +8,14 @@ Currently studying web, automation, and Roblox game development — testing idea
 
 Always learning. Interested in security.
 
+## Languages
+
+<!-- LANGUAGES:START -->
+Currently working with **Luau** — latest active repo: `studio-lorena`.
+
+![Most used languages](assets/languages.svg)
+<!-- LANGUAGES:END -->
+
 ## Contacts
 
 <a href="https://www.instagram.com/_danmach/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="mailto:dmcdev@proton.me">Email</a>
