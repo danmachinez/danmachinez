@@ -62,6 +62,9 @@ def main():
     latest = max(repos, key=lambda r: r["pushed_at"]) if repos else None
     latest_lang = (latest or {}).get("language") or "code"
     latest_name = (latest or {}).get("name", "-")
+    latest_private = bool((latest or {}).get("private"))
+    lock_svg = " 🔒" if latest_private else ""
+    lock_md = " 🔒 `private`" if latest_private else ""
 
     # ---- SVG ----
     width, row_h, pad = 460, 26, 18
@@ -87,7 +90,7 @@ def main():
     stamp = datetime.now(timezone.utc).strftime("%d/%m/%Y")
     parts.append(
         f'<text x="{pad}" y="{height - 14}" font-size="11" fill="#8B949E">'
-        f'Currently working with {latest_lang} · latest repo: {latest_name} · updated {stamp}</text>'
+        f'Currently working with {latest_lang} · latest repo: {latest_name}{lock_svg} · updated {stamp}</text>'
     )
     parts.append("</svg>")
     os.makedirs("assets", exist_ok=True)
@@ -96,7 +99,7 @@ def main():
 
     # ---- README ----
     lines = ["<!-- LANGUAGES:START -->",
-             f"Currently working with **{latest_lang}** — latest active repo: `{latest_name}`.",
+             f"Currently working with **{latest_lang}** — latest active repo: `{latest_name}`{lock_md}.",
              "",
              "![Most used languages](assets/languages.svg)",
              "<!-- LANGUAGES:END -->"]
